@@ -11,3 +11,5 @@
 * Vue article : ajouter les champs photos et catégories
 
 * Activer le lien des actualités
+
+* Ajouter un padding entre les sections
