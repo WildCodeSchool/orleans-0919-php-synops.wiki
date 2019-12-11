@@ -9,3 +9,5 @@
 ## Home
 
 * Vue article : ajouter les champs photos et catégories
+
+* Activer le lien des actualités
