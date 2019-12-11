@@ -1,4 +1,4 @@
-# AdminArticle 
+## AdminArticle 
 
 * revoir les assert NotBlank
 
@@ -6,6 +6,6 @@
 
 * ajouter une catégorie
 
-# Home
+## Home
 
 * Vue article : ajouter les champs photos et catégories
