@@ -8,8 +8,16 @@
 
 ## Home
 
-* Vue article : ajouter les champs photos et catégories
+* Ajouter les champs photos et catégories
 
-* Activer le lien des actualités
+* Activer le lien des actualités vers les articles 
 
 * Ajouter un padding entre les sections
+
+* Plus de contraste sur la barre de navigation / changer le drop-down 
+
+## BDD
+
+* Ajouter les photos
+
+* Ajouter les catégories
