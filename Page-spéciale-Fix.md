@@ -7,7 +7,7 @@
 ## Home
 
 * Ajouter les champs photos et catégories
-* Activer le lien des actualités vers les articles 
+* Activer et centrer le lien des actualités vers les articles 
 * Ajouter un padding entre les sections
 * Ajouter boutton Voir toutes les actus
 * Mettre margin top sur les cards pour responsive
