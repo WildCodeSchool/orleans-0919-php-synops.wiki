@@ -16,6 +16,8 @@
 
 * Plus de contraste sur la barre de navigation / changer le drop-down 
 
+*Ajouter boutton Voir toutes les actus et mettre margin top sur les cards pour responsive
+
 ## BDD
 
 * Ajouter les photos
