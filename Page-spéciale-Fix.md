@@ -11,6 +11,7 @@
 * Ajouter un padding entre les sections
 * Ajouter boutton Voir toutes les actus
 * Mettre margin top sur les cards pour responsive
+* Lien vers accueil logo
 
 ## BDD
 
