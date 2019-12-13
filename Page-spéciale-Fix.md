@@ -20,3 +20,6 @@
 
 ## Articles (list)
 * Utiliser composer truncate sur le texte des cards
+
+## Cards
+* Object fit + hauteur
