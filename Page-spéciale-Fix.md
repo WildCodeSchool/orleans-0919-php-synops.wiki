@@ -23,3 +23,6 @@
 
 ## Cards
 * Object fit + hauteur
+
+## Footer
+* N'est pas fixé en bas
