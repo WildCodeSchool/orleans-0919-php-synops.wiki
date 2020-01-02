@@ -26,3 +26,7 @@
 
 ## Footer
 * N'est pas fixé en bas
+
+## Navbar
+* Utliser render pour ne dropdown afin de ne pas répéter CategoryRepository sur toutes les pages
+* _cf https://symfony.com/doc/current/templates.html#embedding-controllers_
