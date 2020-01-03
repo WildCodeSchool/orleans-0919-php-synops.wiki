@@ -12,6 +12,7 @@
 * Ajouter boutton Voir toutes les actus
 * Mettre margin top sur les cards pour responsive
 * Lien vers accueil logo
+* Petite ombre en dessous de la navbar ? Pour éviter le ton sur ton.
 
 ## BDD
 
