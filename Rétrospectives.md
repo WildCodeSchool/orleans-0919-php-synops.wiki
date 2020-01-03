@@ -25,3 +25,16 @@
 ## Axes d'améliorations :-1:  
 * Mieux partager nos erreurs et difficultés
 * Compréhension des clientes
+
+
+***
+Sprint 03 (Jingle Bells)
+## Points forts: ++
+*  Groupe bien motivé et à l'écoute
+*  Ajout de fonctionnalités à forte valeurs ajoutées 
+
+## Points à améliorer:
+*  Retard du sprint (vacances)
+*  Erreurs à éviter (pour une meilleure du projet)
+*  Eviter des PR tributaires d'autres
+
