@@ -33,7 +33,7 @@
 *  Groupe bien motivé et à l'écoute
 *  Ajout de fonctionnalités à forte valeurs ajoutées 
 
-## Points à améliorer
+## Points faibles
 *  Retard du sprint (vacances)
 *  Erreurs à éviter (pour une meilleure du projet)
 
