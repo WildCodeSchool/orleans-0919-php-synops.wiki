@@ -6,13 +6,14 @@
 
 ## Home
 
+* Routes en Français
 * Ajouter les champs photos et catégories
 * Activer et centrer le lien des actualités vers les articles 
 * Ajouter un padding entre les sections
 * Ajouter boutton Voir toutes les actus
 * Mettre margin top sur les cards pour responsive
 * Lien vers accueil logo
-* Petite ombre en dessous de la navbar ? Pour éviter le ton sur ton.
+* Partenaires monochrome et couleurs en hover
 
 ## BDD
 
