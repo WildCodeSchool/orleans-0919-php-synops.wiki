@@ -4,6 +4,9 @@
 * ajouter le champ photo
 * ajouter une catégorie
 
+## Comments
+* Champs entité
+
 ## Home
 
 * Routes en Français
