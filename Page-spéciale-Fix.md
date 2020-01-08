@@ -12,7 +12,6 @@
 * Ajouter un padding entre les sections
 * Ajouter boutton Voir toutes les actus
 * Mettre margin top sur les cards pour responsive
-* Lien vers accueil logo
 * Partenaires monochrome et couleurs en hover
 
 ## BDD
@@ -32,3 +31,4 @@
 ## Navbar
 * Utliser render pour ne dropdown afin de ne pas répéter CategoryRepository sur toutes les pages
 * _cf https://symfony.com/doc/current/templates.html#embedding-controllers_
+* variable 'categories' dans /register et /article
