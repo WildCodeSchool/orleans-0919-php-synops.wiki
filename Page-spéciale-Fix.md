@@ -12,7 +12,6 @@
 * Ajouter les champs photos et catégories
 * Activer et centrer le lien des actualités vers les articles 
 * Ajouter un padding entre les sections
-* Ajouter boutton Voir toutes les actus
 * Mettre margin top sur les cards pour responsive
 * Partenaires monochrome et couleurs en hover
 
