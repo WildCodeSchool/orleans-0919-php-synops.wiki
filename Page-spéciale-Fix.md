@@ -9,7 +9,6 @@
 
 ## Home
 
-* Routes en Français
 * Ajouter les champs photos et catégories
 * Activer et centrer le lien des actualités vers les articles 
 * Ajouter un padding entre les sections
