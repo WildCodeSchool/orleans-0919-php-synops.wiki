@@ -21,11 +21,6 @@
 * Ajouter les photos
 * Ajouter les catégories
 
-## Articles (list)
-* Utiliser composer truncate sur le texte des cards
-
-## Cards
-* Object fit + hauteur
 
 ## Footer
 * N'est pas fixé en bas
