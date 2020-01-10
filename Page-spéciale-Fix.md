@@ -18,3 +18,4 @@
 
 ## Général
 * Mettre un padding-top a body et supprimer container-content
+* Message flash à ajouter
