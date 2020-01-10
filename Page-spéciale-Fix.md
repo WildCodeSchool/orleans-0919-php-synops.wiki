@@ -22,3 +22,4 @@
 * Mettre un padding-top a body et supprimer container-content
 * Message flash à ajouter
 * Boutons d'upload en français
+* Liens Linkedin oouvert dans nouvelle fenêtre
