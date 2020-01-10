@@ -40,3 +40,18 @@
 ## Axes d'amélioration
 *  Eviter des PR tributaires d'autres
 
+***
+#Sprint 04 ()
+## Points forts ++
+*  Arrive sur la fin du projet
+*  Implémenter toutes les grosses UserStory
+*  Sprint très efficace
+*  Chacun cherche toujours quelques choses à faire
+*  Toujours une bonne entraide dans les débugs .
+
+## Points faibles
+*  UserStory dépendante d'une autre 
+*  Sprint pas finit 
+
+## Axes d'amélioration
+*  
