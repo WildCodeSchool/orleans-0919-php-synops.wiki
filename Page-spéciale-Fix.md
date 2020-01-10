@@ -23,3 +23,6 @@
 
 ## Footer
 * N'est pas fixé en bas
+
+## Général
+* Mettre un padding-top a body et supprimer container-content
