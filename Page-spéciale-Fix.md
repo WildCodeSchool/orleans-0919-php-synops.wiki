@@ -1,14 +1,11 @@
 ## AdminArticle 
 
-* revoir les assert NotBlank
+* Assert NotBlank (picturesFiles, ect..)
 * ajouter une catégorie
-
-## Comments
-* Champs entité
 
 ## Home
 
-* Ajouter le champ catégories
+* Ajouter les champ catégories
 * Ajouter un padding entre les sections
 * Mettre margin top sur les cards pour responsive
 
