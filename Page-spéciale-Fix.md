@@ -24,6 +24,7 @@
 * Boutons d'upload en français
 * Liens Linkedin oouvert dans nouvelle fenêtre
 * Mise à jour de l'inscription avec l'entité User
+* Commentaires Anonyme quand un membre est supprimé
 
 ## Inscription
 * Value pour l'iscription (ex:Employé)
