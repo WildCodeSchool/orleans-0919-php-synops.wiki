@@ -4,6 +4,9 @@
 * ajouter une catégorie
 * Calibrer le Wiziwig (texte couleur est-il possible ?)
 
+## Home
+* aligner titres des engagements
+
 ## BDD
 
 * Ajouter les catégories
