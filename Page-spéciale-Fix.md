@@ -4,11 +4,6 @@
 * ajouter une catégorie
 * Calibrer le Wiziwig (texte couleur est-il possible ?)
 
-## Home
-
-* Ajouter un padding entre les sections
-* Mettre margin top sur les cards pour responsive
-
 ## BDD
 
 * Ajouter les catégories
