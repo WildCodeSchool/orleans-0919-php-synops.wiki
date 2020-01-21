@@ -4,9 +4,6 @@
 * Gérer la cascade article et section
 * Calibrer le Wiziwig (texte couleur est-il possible ?)
 
-## Home
-* aligner titres des engagements
-
 ## Footer
 * N'est pas fixé en bas
 
