@@ -1,7 +1,7 @@
 ## AdminArticle 
 
 * Assert NotBlank (picturesFiles, ect..)
-* ajouter une catégorie
+* Gérer la cascade article et section
 * Calibrer le Wiziwig (texte couleur est-il possible ?)
 
 ## Home
