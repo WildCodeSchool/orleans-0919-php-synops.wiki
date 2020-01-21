@@ -7,10 +7,6 @@
 ## Home
 * aligner titres des engagements
 
-## BDD
-
-* Ajouter les catégories
-
 ## Footer
 * N'est pas fixé en bas
 
