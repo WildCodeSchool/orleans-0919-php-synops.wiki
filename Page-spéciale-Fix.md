@@ -1,6 +1,5 @@
 ## AdminArticle 
 
-* Assert NotBlank (message)
 * Gérer la cascade article et section
 * Calibrer le Wiziwig (texte couleur est-il possible ?)
 * Intégrer les messages flash
