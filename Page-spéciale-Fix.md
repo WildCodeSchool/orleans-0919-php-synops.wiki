@@ -11,6 +11,3 @@
 * Mettre un padding-top a body et supprimer container-content
 * Boutons d'upload en français (browse)
 * Commentaires Anonyme quand un membre est supprimé
-
-## Inscription
-* Value pour l'iscription (ex:Employé)
