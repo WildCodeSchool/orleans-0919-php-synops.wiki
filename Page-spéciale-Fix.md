@@ -2,7 +2,6 @@
 
 * Gérer la cascade article et section
 * Calibrer le Wiziwig (texte couleur est-il possible ?)
-* Intégrer les messages flash
 
 ## Footer
 * N'est pas fixé en bas
